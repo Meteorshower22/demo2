@@ -1,0 +1,32 @@
+.box{
+    display: grid;
+    padding: 20px;
+    grid-template-columns: 100%;
+}
+.title{
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    font-size: 2.5em;
+}
+.click{
+    font-size: 1em;
+    text-decoration: #2225ff underline;
+    cursor: pointer;
+    color: #2225ff;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    box-sizing: border-box;
+    padding: 0 20px 0;
+}
+.form{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 20px;
+}

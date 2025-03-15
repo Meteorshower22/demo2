@@ -1,0 +1,10 @@
+.contain{
+  height: 600px;
+  width: 400px;
+  background: #ffffff;
+  color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+}
